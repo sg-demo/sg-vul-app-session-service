@@ -4,7 +4,7 @@
 ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/session-service
 ARG APP_VERSION=1.5.0
-FROM eclipse-temurin:17.0.8_7-jdk-focal
+FROM eclipse-temurin:17.0.9_9-jdk-focal
 LABEL org.opencontainers.image.title="session-service-ci"
 ENV CI=true MAVEN_OPTS=-Xmx1g
 WORKDIR /build

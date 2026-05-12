@@ -1,6 +1,6 @@
 # Service: session-service
 # Owner: team-identity
-FROM eclipse-temurin:17.0.8_7-jdk-focal AS build
+FROM eclipse-temurin:17.0.9_9-jdk-focal AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
