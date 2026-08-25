@@ -4,7 +4,7 @@ FROM eclipse-temurin:17.0.9_9-jdk-focal AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
-FROM eclipse-temurin:17.0.8_7-jre-focal
+FROM eclipse-temurin:17.0.9_9-jre-focal
 WORKDIR /opt/app
 COPY --from=build /src/target/session-service.jar /opt/app/session-service.jar
 USER 10001
