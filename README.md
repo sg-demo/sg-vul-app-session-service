@@ -4,6 +4,7 @@ Session service: a service in the fictional sg-vul-app platform (Sourcegraph dem
 
 - Owner: `team-identity`
 - Version: 1.5.0
+- Release branch: `release/1.4`
 
 ## Build
 
